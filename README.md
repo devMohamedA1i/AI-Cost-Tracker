@@ -2,6 +2,8 @@
 
 OpenAI-compatible proxy that logs token usage, latency, status, and estimated cost per project and model in SQLite.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## Problem
 
 Teams need visibility into LLM spend before a surprising invoice arrives. This proxy forwards chat completions unchanged while recording usage to a local database and exposing aggregate statistics.
